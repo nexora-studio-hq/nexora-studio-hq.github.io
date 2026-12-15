@@ -65,3 +65,17 @@
         will-change: auto;
     }
 }
+
+/* NEXORA — interactive 3×3 cube canvas */
+#nx3d {
+  pointer-events: auto !important;
+  touch-action: none;
+  cursor: grab;
+}
+#nx3d:active { cursor: grabbing; }
+@media (max-width: 760px) {
+  #nx3d { opacity: .68 !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #nx3d { cursor: default; }
+}
