@@ -179,3 +179,32 @@ main{padding-top:76px}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Final responsive polish: dark luxury palette, legibility and spacing */
+:root{color-scheme:dark;--text:#f0f0f0;--muted:#a1a4a5;--border:rgba(255,255,255,.12)}
+html,body,main,.page{background:#000!important;color:#f0f0f0}
+body{font-family:Inter,Vazirmatn,Arial,sans-serif}
+a{color:#e5e5e5}
+:focus-visible{outline:2px solid #fff!important;outline-offset:4px!important}
+.hero-stage{min-height:min(820px,calc(100svh - 76px));}
+.hero-copy h1{font-family:"Instrument Serif","Times New Roman",serif}
+.hero-copy h2{font-weight:500}
+.section-heading h2,.page-heading h1,.feature-copy h2,.video-section h2,.about-panel h2,.simple-cta h2{font-family:"Instrument Serif","Times New Roman",serif;font-weight:400;letter-spacing:-.025em}
+.service-card,.contact-card,.p-card,.tutorial-card,.about-panel,.order-panel,.price-panel,.reviews-form-panel,.reviews-grid>*{
+ background:#08090b!important;border-color:rgba(255,255,255,.12)!important;color:#f0f0f0!important;box-shadow:none!important
+}
+.service-card:hover,.contact-card:hover,.p-card:hover{border-color:rgba(255,255,255,.35)!important;background:#0c0d10!important}
+.service-card p,.contact-card p,.p-card p,.about-panel p:not(.eyebrow),.page-heading p:not(.eyebrow),.section-heading p:not(.eyebrow){color:#a1a4a5!important}
+.button-primary{background:rgba(255,255,255,.09)!important;border:1px solid rgba(255,255,255,.17)!important;color:#fff!important;border-radius:12px}
+.button-primary:hover{background:rgba(255,255,255,.16)!important;border-color:rgba(255,255,255,.42)!important}
+.button-secondary{color:#b9babc!important}
+.search-panel{background:rgba(8,9,11,.98)!important;border-color:rgba(255,255,255,.12)!important}
+.search-input-row input,.order-panel input,.order-panel select,.order-panel textarea,.reviews-form input,.reviews-form select,.reviews-form textarea{
+ color:#f0f0f0!important;background:#0b0e14!important;border:1px solid rgba(255,255,255,.14)!important
+}
+.notice{color:#c6c6c6!important;background:#090a0c!important;border-color:rgba(255,255,255,.12)!important}
+.feature-visual{background:#090a0c!important;border:1px solid rgba(255,255,255,.12)}
+.site-footer{background:#000!important;border-top:1px solid rgba(255,255,255,.1)}
+@media(max-width:900px){.hero-stage{grid-template-columns:1fr;min-height:720px}.hero-copy{text-align:center}.hero-copy h2,.hero-description{margin-left:auto;margin-right:auto}.hero-actions{justify-content:center}#nx3d{opacity:.55}}
+@media(max-width:600px){.hero-stage{min-height:680px;padding:70px 18px}.hero-copy h1{font-size:clamp(64px,18vw,100px)}.hero-copy h2{font-size:25px}.hero-description{font-size:15px}.feature-section{grid-template-columns:1fr;margin:75px auto 110px;padding:0 18px}.service-grid,.full-service-grid,.portfolio-grid,.contact-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
