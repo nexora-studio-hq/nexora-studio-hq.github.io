@@ -1,0 +1,90 @@
+/* NEXORA — Consistent portfolio cards */
+#portfolio .portfolio-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  align-items: stretch;
+  gap: 22px !important;
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto 110px !important;
+  padding: 0 clamp(20px, 5vw, 72px) !important;
+}
+#portfolio .p-card {
+  display: flex !important;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  padding: 0 0 22px !important;
+  overflow: hidden;
+  color: #24231f !important;
+  background: #fffefa !important;
+  border: 1px solid #e6e2d9 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 28px rgba(30, 27, 20, .07) !important;
+  text-decoration: none;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+#portfolio .p-card:hover {
+  background: #fffefa !important;
+  border-color: #c9c1b2 !important;
+  box-shadow: 0 16px 38px rgba(30, 27, 20, .12) !important;
+  transform: translateY(-5px);
+}
+#portfolio .p-card > img,
+#portfolio .p-card > video,
+#portfolio .p-card > .image-fallback {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  flex: 0 0 auto;
+  object-fit: cover;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #eeece6;
+}
+#portfolio .p-card > .image-fallback {
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  color: #77736a !important;
+  font: 400 13px/1.8 var(--sans, sans-serif);
+  text-align: center;
+}
+#portfolio .p-card h2 {
+  margin: 19px 22px 6px !important;
+  color: #24231f !important;
+  font: 600 clamp(21px, 2vw, 27px)/1.35 var(--serif, Georgia, serif) !important;
+}
+#portfolio .p-card p {
+  margin: 0 22px !important;
+  color: #706d65 !important;
+  font: 400 14px/1.8 var(--sans, sans-serif) !important;
+}
+#portfolio .loading-message,
+#portfolio .empty-state {
+  grid-column: 1 / -1;
+  padding: 28px;
+  color: #625f57;
+  background: #fffefa;
+  border: 1px solid #e6e2d9;
+  border-radius: 18px;
+}
+@media (max-width: 980px) {
+  #portfolio .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 640px) {
+  #portfolio .portfolio-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+    padding-inline: 18px !important;
+    margin-bottom: 70px !important;
+  }
+  #portfolio .p-card { border-radius: 17px !important; }
+  #portfolio .p-card h2 { margin: 16px 18px 5px !important; }
+  #portfolio .p-card p { margin-inline: 18px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #portfolio .p-card { transition: none; }
+}
